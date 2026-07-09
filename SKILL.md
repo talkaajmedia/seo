@@ -103,10 +103,11 @@ Every command below works as a slash command (if your Claude environment registe
 | `/rich-results` | Rich-result eligibility by schema type | `schema-rich-results.md` |
 | `/content-calendar` | Turn the cluster/audit plan into a scheduled calendar | `topic-clusters.md` |
 | `/90-day-plan` | Phased quarter sprint built from the audit | `90-day-plan.md` |
+| `/statistics-page` | Build a sourced, linkable statistics/data page that earns organic backlinks and citations | `statistics-page-playbook.md` |
 | `/backlink-strategy` | Organic backlink strategy | `link-building-free.md` |
 | `/link-building` | Same as `/backlink-strategy` | `link-building-free.md` |
 | `/seo-report` | Assemble any of the above into one client-ready report | `audit-playbook.md` (report format) |
-| `/humanize` | Remove AI-writing patterns from SEO content so it reads naturally (also apply automatically as a final pass on anything written with `/blog-writer`, `/landing-page`, `/product-page`, `/category-page`, `/rewrite`, or `/news-seo`) | `content-humanizer.md` |
+| `/humanize` | Remove AI-writing patterns from SEO content so it reads and detects as naturally human-written (also applied automatically as a final pass on anything written with `/blog-writer`, `/landing-page`, `/product-page`, `/category-page`, `/rewrite`, `/statistics-page`, or `/news-seo`) | `content-humanizer.md` |
 
 **A note on `/parasite-seo`:** classic "parasite SEO" (publishing on a third-party high-authority domain to borrow its ranking power, e.g. Medium/LinkedIn articles, sometimes to rank for things a brand's own site couldn't or shouldn't) sits close to search-engine-guideline violations when used to manipulate rankings, and can get content removed or the practice devalued. This skill routes that request to the legitimate version of the same idea — genuine guest posting, syndication, and third-party presence building — in `link-building-free.md`, rather than tactics designed purely to exploit another site's authority.
 
